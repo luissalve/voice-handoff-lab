@@ -1,4 +1,4 @@
-<img src="./assets/cover.png" width="100%" alt="Voice Handoff Lab">
+<a href="https://luissalve.github.io/voice-handoff-lab/"><img src="./assets/cover.png" width="100%" alt="Voice Handoff Lab"></a>
 
 <h1 align="center">Voice Handoff Lab</h1>
 
