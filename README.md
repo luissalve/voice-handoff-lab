@@ -9,7 +9,7 @@
   <a href="./tests/handoff.test.js">Tests</a>
 </p>
 
-A caller asks for Thursday, then changes the delivery to Friday. What should dispatch receive? Listen to the caller correct the date, check the source of each detail and approve the handoff before exporting it.
+This demo links each handoff detail to its source in a recorded conversation. Reviewers can check the evidence in English or Spanish, resolve corrections and approve an export. A later edit invalidates the approval.
 
 [![Transcript and call review with a correction to the delivery date](./assets/preview.png)](https://luissalve.github.io/voice-handoff-lab/)
 
